@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memória RAM - Trabalho Faculdade</title>
+
+<style>
+:root{
+--bg:#0b1020;
+--card:#131a2e;
+--card2:#1a2340;
+--txt:#eef3ff;
+--muted:#b9c4e0;
+--pri:#62d0ff;
+--ok:#49e3a5;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Segoe UI,Arial,sans-serif;
+background:linear-gradient(180deg,#09101d,#111936 40%,#0b1020);
+color:var(--txt);
+line-height:1.7;
+}
+
+header{
+padding:60px 20px;
+text-align:center;
+background:
+radial-gradient(circle at top right,#62d0ff55,transparent 30%),
+radial-gradient(circle at top left,#7c5cff55,transparent 30%);
+}
+
+h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+.sub{
+color:var(--muted);
+max-width:900px;
+margin:auto;
+}
+
+.heroimg{
+max-width:980px;
+margin:25px auto 0;
+border-radius:24px;
+overflow:hidden;
+box-shadow:0 20px 60px #0007;
+}
+
+.heroimg img{
+width:100%;
+display:block;
+}
+
+main{
+max-width:1180px;
+margin:auto;
+padding:30px 18px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:22px;
+}
+
+.card{
+background:linear-gradient(180deg,var(--card),var(--card2));
+padding:24px;
+border-radius:22px;
+border:1px solid #ffffff14;
+box-shadow:0 15px 40px #0005;
+}
+
+.card h2{
+color:var(--pri);
+margin-bottom:12px;
+font-size:1.4rem;
+}
+
+.card h3{
+color:var(--ok);
+margin:12px 0 8px;
+}
+
+.card ul{
+padding-left:20px;
+}
+
+.card li{
+margin:6px 0;
+}
+
+.wide{
+grid-column:1/-1;
+}
+
+.grid2{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:14px;
+}
+
+.mini{
+background:#ffffff08;
+padding:14px;
+border-radius:16px;
+}
+
+.tag{
+display:inline-block;
+background:#ffffff10;
+padding:6px 10px;
+border-radius:999px;
+margin:4px;
+color:var(--muted);
+}
+
+/* Rodapé */
+footer{
+margin-top:40px;
+background:#07101e;
+border-top:1px solid #ffffff14;
+text-align:center;
+padding:22px 10px;
+color:var(--muted);
+font-size:.92rem;
+}
+
+footer img{
+width:50px;
+margin-bottom:8px;
+}
+
+footer p{
+margin:4px 0;
+}
+
+footer strong{
+color:#fff;
+}
+
+@media(max-width:700px){
+h1{font-size:2rem;}
+.grid2{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Tudo Sobre Memória RAM</h1>
+
+<p class="sub">
+Trabalho acadêmico com explicações completas sobre conceito,
+funcionamento, evolução histórica, fabricantes, diferenças entre
+memória e armazenamento e importância da RAM nos computadores modernos.
+</p>
+
+<div class="heroimg">
+<img src="https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=1400&q=80" alt="Memória RAM">
+</div>
+</header>
+
+<main>
+
+<section class="card wide">
+<h2>O que é Memória RAM?</h2>
+
+<p>
+Na informática, o termo memória normalmente se refere à
+<b>RAM (Random Access Memory)</b>, ou Memória de Acesso Aleatório.
+Ela é utilizada para armazenar temporariamente dados e instruções
+necessárias para que o computador execute tarefas no momento atual.
+</p>
+
+<p>
+A CPU acessa a RAM com alta velocidade, carregando programas como
+navegadores, editores de texto, jogos e sistemas operacionais.
+Isso reduz o tempo de espera do usuário e melhora a produtividade.
+</p>
+
+<h3>Funções principais</h3>
+<ul>
+<li>Guardar temporariamente dados em uso.</li>
+<li>Permitir acesso rápido da CPU.</li>
+<li>Executar vários programas simultaneamente.</li>
+<li>Melhorar desempenho geral do sistema.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Memória x Armazenamento</h2>
+
+<ul>
+<li><b>Memória RAM:</b> temporária e veloz.</li>
+<li><b>HD/SSD:</b> armazenamento permanente.</li>
+<li>Ao desligar o computador, os dados da RAM são apagados.</li>
+<li>Arquivos salvos em HD/SSD permanecem intactos.</li>
+</ul>
+
+<p>
+Uma comparação clássica:
+a RAM é a mesa de trabalho;
+o HD/SSD é o arquivo onde documentos ficam guardados.
+</p>
+</section>
+
+<section class="card">
+<h2>Onde fica a memória?</h2>
+
+<p>
+A memória fica instalada na <b>placa-mãe</b>, em slots específicos.
+Antigamente, chips podiam ser soldados diretamente na placa.
+Com a necessidade de expansão, surgiram módulos removíveis.
+</p>
+
+<div class="tag">SIMM (antigo)</div>
+<div class="tag">DIMM (atual)</div>
+<div class="tag">SO-DIMM (notebooks)</div>
+</section>
+
+<section class="card">
+<h2>Bancos de Memória</h2>
+
+<p>
+Os computadores organizam a RAM em bancos de memória.
+O número de bancos varia conforme placa-mãe e processador.
+</p>
+
+<ul>
+<li>A CPU influencia a comunicação com a RAM.</li>
+<li>Mais bancos permitem expansão futura.</li>
+<li>Dual Channel e Quad Channel aumentam desempenho.</li>
+</ul>
+</section>
+
+<section class="card wide">
+<h2>De onde vem a memória?</h2>
+
+<p>
+O tipo mais comum de chip é o <b>DRAM</b>.
+Esses chips são fabricados em larga escala em fábricas altamente especializadas.
+Depois disso, seguem para empresas montadoras de módulos,
+que transformam chips em pentes de memória prontos para venda.
+</p>
+
+<div class="grid2">
+
+<div class="mini">
+<h3>Principais fabricantes históricos</h3>
+<ul>
+<li>Fujitsu</li>
+<li>Hitachi</li>
+<li>Micron</li>
+<li>Mitsubishi</li>
+<li>Motorola</li>
+<li>NEC</li>
+<li>Samsung</li>
+<li>Toshiba</li>
+</ul>
+</div>
+
+<div class="mini">
+<h3>Como é vendida</h3>
+<p>
+Grande parte da produção é negociada em contratos de longo prazo
+entre fabricantes e grandes empresas.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="card wide">
+<h2>Evolução da Memória RAM</h2>
+
+<div class="grid2">
+
+<div class="mini"><h3>SDR SDRAM</h3><p>Anos 1990 - até 133 MHz</p></div>
+<div class="mini"><h3>DDR</h3><p>2002 - 200 a 400 MHz</p></div>
+<div class="mini"><h3>DDR2</h3><p>2004 - 400 a 800 MHz</p></div>
+<div class="mini"><h3>DDR3</h3><p>2007 - 800 a 1600 MHz</p></div>
+<div class="mini"><h3>DDR4</h3><p>2014 - 2133 a 3200 MHz</p></div>
+<div class="mini"><h3>DDR5</h3><p>Atual geração</p></div>
+
+</div>
+</section>
+
+<section class="card wide">
+<h2>Impacto da Evolução da RAM</h2>
+
+<ul>
+<li><b>Desempenho:</b> processadores acessam mais dados em menos tempo.</li>
+<li><b>Eficiência energética:</b> menor consumo e menos calor.</li>
+<li><b>Confiabilidade:</b> maior estabilidade.</li>
+<li><b>Capacidade:</b> de MB para dezenas de GB.</li>
+<li><b>Uso real:</b> essencial para jogos, edição e multitarefa.</li>
+</ul>
+
+<p>
+Sem essa evolução, sistemas modernos não funcionariam
+com a velocidade atual.
+</p>
+</section>
+
+</main>
+
+<footer>
+<img src="https://identidade.paginas.ufsc.br/files/2010/09/brasao_UFSC_vertical_sigla1.jpg">
+
+<p><strong>Universidade Federal de Santa Catarina</strong></p>
+<p>Desenvolvedoras: Joyce, Gabrielli Alani, Mariah, Jaqueline e Sofia O.</p>
+<p>Abril 2026</p>
+</footer>
+
+</body>
+</html>
